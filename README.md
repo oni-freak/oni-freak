@@ -1,5 +1,5 @@
 ##
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bluunnyyy&label=%20bubs&color=0e75b6&style=flat" alt="bluunnyyy" /> </p>
+![](https://komarev.com/ghpvc/?username=oni-freak&color=white)
 
 
 
