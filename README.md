@@ -1,7 +1,6 @@
 ##
-![](https://komarev.com/ghpvc/?username=oni-freak&color=white)
 
-
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=oni-freak&label=%20bubs&color=FFFACD&style=flat" alt="oni-freak" /> </p>
 
 
 
