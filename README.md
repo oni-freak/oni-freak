@@ -11,7 +11,7 @@
 
 
 
-<img width="1000" height="1000" alt="Untitled226_20261213175522" src="https://github.com/user-attachments/assets/3735304c-16b8-4941-a7fe-3fe8bf347e06" />
+<img width="1952" height="626" alt="Untitled229_20261213151215" src="https://github.com/user-attachments/assets/b847b1f7-fd0c-4d43-aad4-d2dcfbf16eb0" />
 
 
 
@@ -28,7 +28,8 @@
 
 
 
-<img width="1000" height="1000" alt="Untitled226_20261213145815" src="https://github.com/user-attachments/assets/e860884d-af52-44ed-91b9-9bf6f068139e" />
+<img width="1000" height="1000" alt="Untitled226_20261213175522" src="https://github.com/user-attachments/assets/b715de63-04f5-42be-a1c2-8c37486d7c3f" />
+
 
 
 
